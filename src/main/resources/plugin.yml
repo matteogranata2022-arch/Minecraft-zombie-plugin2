@@ -1,0 +1,5 @@
+name: BO2Shop
+version: 1.0
+main: com.bo2.BO2Shop
+api-version: '1.21'
+softdepend: [QualityArmory]
