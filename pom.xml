@@ -2,8 +2,8 @@
          xmlns:xsi="http://w3.org"
          xsi:schemaLocation="http://apache.org http://apache.org">
     <modelVersion>4.0.0</modelVersion>
-    <groupId>com.bo2</groupId>
-    <artifactId>BO2Shop</artifactId>
+    <groupId>com.zombiegame</groupId>
+    <artifactId>Zombiegame</artifactId>
     <version>1.0</version>
 
     <properties>
